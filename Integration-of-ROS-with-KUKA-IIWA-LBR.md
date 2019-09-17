@@ -8,3 +8,6 @@ https://www.researchgate.net/publication/314516307_A_ROS-integrated_API_for_the_
 
 ### Thesis for setup and interface ROS(1) with KUKA. Useful links in reference:
 https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2490915/16482_FULLTEXT.pdf?sequence=1&isAllowed=y
+
+### KUKAvarProxy
+https://github.com/OpenKuka/KukavarProxy
