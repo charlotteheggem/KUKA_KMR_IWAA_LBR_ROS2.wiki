@@ -13,3 +13,6 @@ https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/2490915/16482_FULLTEX
 
 ### KUKAvarProxy
 https://github.com/OpenKuka/KukavarProxy
+
+### ROS2 integration with KUKA, Git proof of concept: 
+https://roscon.ros.org/2017/presentations/ROSCon%202017%20ROS2%20Vision-Based%20Manipulation.pdf
